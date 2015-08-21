@@ -1,5 +1,8 @@
 Currently, the House Cup allows admins to customize the following settings, available under the settings tab in the admin panel:
 
+**General Settings**
+* grades: List of all grades the school has. Should also include "other" for administrators/other staff.
+
 **Theming Settings**
 * navbar-background-color: This is the color of the top bar. Must be a Hex color value.
 * navbar-foreground-color: This is the color of the text on the top bar. Must be a Hex color value.

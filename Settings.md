@@ -12,8 +12,10 @@ Currently, the House Cup allows admins to customize the following settings, avai
 
 **Rate Limiting Settings**
 * rate-limit: Whether to enable the rate limiting feature and only allow a certain number of points to be allocated during a given time period by a staff member. must be either "true" or "false". True enables the feature
-* rate-limit-max-points: The maximum amount of points a staff can allocate in the given time. Must be a whole number
-* rate-limit-reset-minutes: How long to look back when seeking out the max points to rate limit. So you can say a max of 50 points in 10 minutes. Must be a whole number.
+* rate-limit-max-positive-points: The maximum amount of points a staff can add in the given time. Must be a whole number
+* rate-limit-max-negative-points: The maximum amount of points a staff can remove in the given time. Must be a whole number
+* rate-limit-positive-reset-minutes: How long to look back when seeking out the max points to rate limit for added points. So you can say a max of 50 points in 10 minutes. Must be a whole number.
+* rate-limit-negative-reset-minutes: How long to look back when seeking out the max points to rate limit for added points. So you can say a max of 50 points in 10 minutes. Must be a whole number.
 
 **View Customization Settings**
 * show-house-text-names: Whether to show the text name of a house under it's logo. Must be "true" or "false", defaults to false.

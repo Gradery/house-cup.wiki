@@ -2,6 +2,8 @@ Currently, the House Cup allows admins to customize the following settings, avai
 
 **General Settings**
 * grades: List of all grades the school has. Should also include "other" for administrators/other staff.
+* track-student-points: This setting enables you to track what students are earning points. By default, the House Cup system only tracks what house is getting points, not what student earned the points. This turns it on. Must be "true" or "false". Defaults to false.
+* require-student-points: Whether selecting a student is required to submit points. If this is disabled, and track-student-points is true, you can give points both to a house, and to a specific student. Must be "true" or "false". Defaults to false.
 
 **Theming Settings**
 * navbar-background-color: This is the color of the top bar. Must be a Hex color value.

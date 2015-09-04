@@ -2,6 +2,7 @@ Currently, the House Cup allows admins to customize the following settings, avai
 
 **General Settings**
 * grades: List of all grades the school has. Should also include "other" for administrators/other staff.
+* house-term: Term for what a "house" is called at your school, as some school do not call them houses. Can be any string, and should be capitalized. Defaults to "House" if not set.
 * track-student-points: This setting enables you to track what students are earning points. By default, the House Cup system only tracks what house is getting points, not what student earned the points. This turns it on. Must be "true" or "false". Defaults to false.
 * require-student-points: Whether selecting a student is required to submit points. If this is disabled, and track-student-points is true, you can give points both to a house, and to a specific student. Must be "true" or "false". Defaults to false.
 

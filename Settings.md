@@ -24,3 +24,5 @@ Currently, the House Cup allows admins to customize the following settings, avai
 * show-house-text-names: Whether to show the text name of a house under it's logo. Must be "true" or "false", defaults to false.
 * show-note-section: Whether to show a text area for staff to enter notes about why they are giving out points. Must be "true" or "false". Defaults to false
 * note-required: Whether a note is required to be entered in order to give out points. Must be "true" or "false". Defaults to false.
+* custom-points: Whether to allow staff to enter custom points. These must still adhere to the point limits. Must be "true" or "false". Defaults to false
+* multiple-assignments: Whether to allow staff to assign the same activity multiple times. This submits the same activity one after the other automatically, so that the staff doesn't have to re-enter the same thing multiple times. Must be "true" or "false". Defaults to false.

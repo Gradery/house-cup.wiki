@@ -5,6 +5,8 @@ Currently, the House Cup allows admins to customize the following settings, avai
 * house-term: Term for what a "house" is called at your school, as some school do not call them houses. Can be any string, and should be capitalized. Defaults to "House" if not set.
 * track-student-points: This setting enables you to track what students are earning points. By default, the House Cup system only tracks what house is getting points, not what student earned the points. This turns it on. Must be "true" or "false". Defaults to false.
 * require-student-points: Whether selecting a student is required to submit points. If this is disabled, and track-student-points is true, you can give points both to a house, and to a specific student. Must be "true" or "false". Defaults to false.
+* recalculate-scores-nightly: Whether to recalculate the scores nightly. This dumps the current score for each house, and recalculates it based on the Point Assignments. Useful for making deleting point assignments easier as that night it will update the points. Must be "true" or "false". Defaults to false
+* recalculate-points-since: In combination with recalculate-scores-nightly, this setting determines how far back to look at the point assignments when recalculating the scores. Must be a date in the format mm/dd/yy, such as 11/11/11. Defaults to all available point assignments if not set.
 
 **Theming Settings**
 * navbar-background-color: This is the color of the top bar. Must be a Hex color value.
